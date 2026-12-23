@@ -8,11 +8,13 @@ for clinical programming.
 
 ## Open source
 
-- **[autoslider.core](https://github.com/pharmaverse/autoslider.core/pull/137)** · I added
+- **autoslider.core** · [Issue #130](https://github.com/pharmaverse/autoslider.core/issues/130) · [Merged PR #137](https://github.com/pharmaverse/autoslider.core/pull/137)  
+  I added
   `t_mh_slide()` to summarize medical history by treatment group, system organ class,
   and preferred term. The table reports patient counts separately from the number of
   medical history records.
-- **[admiral](https://github.com/pharmaverse/admiral/issues/3250)** · I reported a bug in a join
+- **admiral** · [Issue #3250](https://github.com/pharmaverse/admiral/issues/3250)  
+  I reported a bug in a join
   error message that pointed users to `tryCatch()` instead of `derive_vars_transposed()`
   and shared reproducible examples with duplicate keys.
 
@@ -37,4 +39,4 @@ for clinical programming.
 
 I love traveling, especially in Japan, and enjoy hiking at a leisurely pace.
 
-<img src="japan.png" width="620" alt="Places I’ve visited in Japan: Tokyo, Osaka, Kobe, Toyama, Kanazawa, Nagasaki, Kumamoto, Nagoya, Inuyama, Miyazaki, Kagoshima, Nagano, Matsumoto, Hiroshima, and Okayama.">
+<img src="japan.png" width="620" alt="Places I’ve visited in Japan: Tokyo, Osaka, Kobe, Toyama, Kanazawa, Nagasaki, Kumamoto, Nagoya, Inuyama, Miyazaki, Kagoshima, Nagano, Matsumoto, Hiroshima, Okayama, Kyoto, Fukuoka, and Yokohama.">
