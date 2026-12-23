@@ -1,42 +1,51 @@
 # Ben Gao
 
-I’ve worked as a **statistical programmer** in the pharmaceutical industry since 2016,
-after a year in data management. I’m particularly interested in open source R packages
-for clinical programming.
+**Statistical programmer** in the pharmaceutical industry since 2016, with a year of
+prior experience in data management. Open source contributor to R packages for
+clinical programming.
 
-[pgaobenp@163.com](mailto:pgaobenp@163.com)
+✉️ [pgaobenp@163.com](mailto:pgaobenp@163.com)
 
-## Open source
-
-- **autoslider.core** · [Issue #130](https://github.com/pharmaverse/autoslider.core/issues/130) · [Merged PR #137](https://github.com/pharmaverse/autoslider.core/pull/137)  
-  I added
-  `t_mh_slide()` to summarize medical history by treatment group, system organ class,
-  and preferred term. The table reports patient counts separately from the number of
-  medical history records.
-- **admiral** · [Issue #3250](https://github.com/pharmaverse/admiral/issues/3250)  
-  I reported a bug in a join
-  error message that pointed users to `tryCatch()` instead of `derive_vars_transposed()`
-  and shared reproducible examples with duplicate keys.
+---
 
 ## Clinical programming
 
-- **Study data and reporting** · I program data validation listings, map study data to
-  SDTM, and create ADaM datasets and tables, figures, and listings (TFLs).
-- **Regulatory submissions** · I’ve programmed analyses for integrated summaries of safety
-  and helped prepare electronic submission (eSUB) packages, including one in 2021
-  with components built in R.
-- **Reusable tools** · I develop standard SAS macros and R packages for clinical programming.
+- **Study data and reporting** · Data validation listings, SDTM mapping, ADaM datasets,
+  and tables, figures, and listings (TFLs)
+- **Safety analyses** · Programming for integrated summaries of safety (ISS)
+- **Regulatory submissions** · Electronic submission (eSUB) packages, including a
+  **2021 submission with R-based components**
+- **Tool development** · Standard SAS macros and R packages for clinical programming
 
-**Languages** · SAS, R, Python, JavaScript  
-**Standards** · CDISC and regulatory data submission standards
+---
 
-## Education
+## Open source
 
-- **M.S. in Chemical Engineering** · Rutgers, The State University of New Jersey (2015)
-- **B.Eng. in Pharmaceutical Preparations** · East China University of Science and Technology (ECUST, 2012)
+- **autoslider.core** · `t_mh_slide()`, a medical history table by treatment group,
+  system organ class, and preferred term. [Issue #130](https://github.com/pharmaverse/autoslider.core/issues/130) ·
+  [Merged PR #137](https://github.com/pharmaverse/autoslider.core/pull/137)
+- **admiral** · Bug report with reproducible examples of misleading join error
+  messages in `derive_vars_transposed()` and `derive_vars_merged()`.
+  [Issue #3250](https://github.com/pharmaverse/admiral/issues/3250)
+
+---
+
+## Background
+
+- **M.S. in Chemical Engineering**, Rutgers, The State University of New Jersey (2015)
+- **B.Eng. in Pharmaceutical Preparations**, East China University of Science and Technology (ECUST, 2012)
+
+## Skills
+
+| Area | Skills |
+|---|---|
+| **Programming** | SAS · R · Python · JavaScript |
+| **Standards** | CDISC (SDTM, ADaM) · Regulatory data submission standards |
+
+---
 
 ## Outside work
 
-I love traveling, especially in Japan, and enjoy hiking at a leisurely pace.
+Travel, especially in Japan, and leisurely hikes.
 
-<img src="japan.png" width="620" alt="Places I’ve visited in Japan: Tokyo, Osaka, Kobe, Toyama, Kanazawa, Nagasaki, Kumamoto, Nagoya, Inuyama, Miyazaki, Kagoshima, Nagano, Matsumoto, Hiroshima, Okayama, Kyoto, Fukuoka, and Yokohama.">
+<img src="japan.png" width="620" alt="18 cities visited in Japan: Tokyo, Osaka, Kobe, Toyama, Kanazawa, Nagasaki, Kumamoto, Nagoya, Inuyama, Miyazaki, Kagoshima, Nagano, Matsumoto, Hiroshima, Okayama, Kyoto, Fukuoka, and Yokohama.">
