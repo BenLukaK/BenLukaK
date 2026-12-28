@@ -47,5 +47,3 @@ clinical programming.
 ## Outside work
 
 Travel, especially in Japan, and leisurely hikes.
-
-<img src="japan.png" width="620" alt="18 cities visited in Japan: Tokyo, Osaka, Kobe, Toyama, Kanazawa, Nagasaki, Kumamoto, Nagoya, Inuyama, Miyazaki, Kagoshima, Nagano, Matsumoto, Hiroshima, Okayama, Kyoto, Fukuoka, and Yokohama.">
